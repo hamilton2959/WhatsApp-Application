@@ -2,6 +2,7 @@ spring:
   application:
     name: whatsapp
   datasource:
+    driver-class-name: org.postgresql.Driver
     url: jdbc:postgresql://localhost:5432/whatsapp_clone
     username: postgres
     password: admin123
@@ -25,11 +26,13 @@ spring:
     multipart:
       max-file-size: 50MB
 
-springdoc:
-  default-procedures-media-type: application/json
+#springdoc:
+#  default-procedures-media-type: application/json
 
 
 application:
   file:
     uploads:
       media-output-path: ./uploads
+springdoc:
+  default-produces-media-type: application/json

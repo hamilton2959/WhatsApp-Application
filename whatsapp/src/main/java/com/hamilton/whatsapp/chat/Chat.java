@@ -1,6 +1,9 @@
 package com.hamilton.whatsapp.chat;
 
 import com.hamilton.whatsapp.common.BaseAuditingEntity;
+import com.hamilton.whatsapp.message.Message;
+import com.hamilton.whatsapp.message.MessageState;
+import com.hamilton.whatsapp.message.MessageType;
 import com.hamilton.whatsapp.user.User;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

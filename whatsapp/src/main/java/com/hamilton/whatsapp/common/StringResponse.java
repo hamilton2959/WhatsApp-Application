@@ -9,5 +9,5 @@ import lombok.*;
 @Builder
 public class StringResponse {
 
-    private String response;
+    public String response;
 }

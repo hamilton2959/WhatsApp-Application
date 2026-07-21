@@ -1,5 +1,7 @@
 package com.hamilton.whatsapp.chat;
 
+import com.hamilton.whatsapp.user.User;
+import com.hamilton.whatsapp.user.UserRepository;
 import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.Authentication;
